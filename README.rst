@@ -305,6 +305,12 @@ You can install the package by ``apt`` via a Personal Package Archive (`PPA <htt
     sudo apt update
     sudo apt install python3-allpairspy
 
+Installation: zypper
+==================================
+::
+
+    sudo zypper install python3-allpairspy
+
 
 Known issues
 ------------
