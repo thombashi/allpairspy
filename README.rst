@@ -319,7 +319,7 @@ Known issues
 
 Dependencies
 ------------
-Python 3.7+
+Python 3.10+
 no external dependencies.
 
 
