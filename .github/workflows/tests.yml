@@ -1,6 +1,10 @@
 name: Tests
 
 on:
+  schedule:
+    # Weekly, Sunday 09:23 UTC (off-peak; avoids top-of-hour congestion)
+    - cron: '23 9 * * 0'
+  workflow_dispatch:
   push:
     paths-ignore:
       - '.gitignore'
